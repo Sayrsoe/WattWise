@@ -1,0 +1,21 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+[browser]
+gatherUsageStats = false
+[theme]
+base = "dark"
+primaryColor = "#A5B4FC"
+backgroundColor = "#08090F"
+secondaryBackgroundColor = "#131827"
+textColor = "#F2F4FF"
+borderColor = "#46516B"
+dataframeHeaderBackgroundColor = "#1C2336"
+showWidgetBorder = true
+showSidebarBorder = true
+[theme.sidebar]
+backgroundColor = "#0B0E18"
+secondaryBackgroundColor = "#192136"
+[client]
+toolbarMode = "minimal"

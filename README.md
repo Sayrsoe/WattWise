@@ -1,191 +1,95 @@
-# WattWise AI — Home Energy Advisor & Smart Schedule Optimizer
+# WattWise 2.1 — Intelligent Energy Scheduler
 
-> **Project status: Planning / proposal stage.** This repository currently contains the project documentation. The application and AI algorithms are **not implemented yet**.
+A CSC472 Artificial Intelligence project. WattWise uses **A* heuristic search** to find a minimum modeled electricity charge for flexible household appliances, and symbolic production rules to explain energy-use recommendations.
 
-**Course:** CSC472 — Artificial Intelligence  
-**Project type:** University group project  
-**Team:** Add group member names here
+**Release status:** independently tested 2.1 application candidate; one recommendation wording issue and real-browser acceptance remain open. This is not a fully accepted final release. See [review summary](docs/REVIEW_STATUS.md).
 
-## 1. Project overview
+## What it does
 
-WattWise AI is a proposed home energy management application that helps people understand their electricity use, estimate costs, and plan energy-saving actions.
+- **Overview:** daily energy estimates and evidence-backed recommendations.
+- **Appliances:** enter power, duration, operating windows and original times.
+- **Smart Planner:** optimize with A*, compare original and optimized plans, view hourly load and optional search reasoning.
+- **Settings:** edit tariff, flexible-load cap and quiet hours, reset the example and preview estimates.
 
-Users will enter information about household appliances, such as power ratings and daily usage hours. WattWise will calculate estimated energy consumption, apply a **Rule-Based Expert System** to explain potential energy-saving opportunities, and use **A* Search** to suggest lower-cost schedules for appliances that can run at different times.
+## Quick start — Windows / existing environment
 
-**Main goal:** Help households make better energy decisions with understandable AI recommendations and transparent calculations.
+Open PowerShell in the repository folder (the directory containing `app.py`). Supply the path to your existing Python environment with Streamlit installed:
 
-## 2. Problem statement
-
-Many people know how much they pay for electricity, but may not know:
-
-- Which appliances contribute most to their estimated usage.
-- How changes in usage hours affect their estimated bill.
-- Whether moving flexible appliance use to different hours could reduce costs when electricity rates vary by time.
-- Why an energy-saving recommendation was made.
-
-WattWise aims to make these decisions easier to understand.
-
-## 3. Main objectives
-
-1. Estimate daily and monthly electricity use in **kilowatt-hours (kWh)**.
-2. Estimate electricity cost using a user-provided tariff.
-3. Identify high-usage appliances with an explainable rule-based system.
-4. Find a valid, lower-cost schedule for flexible appliances using A* Search.
-5. Display recommendations and before/after comparisons in a simple dashboard.
-
-## 4. Planned features (MVP)
-
-| Feature | What it does | Status |
-|---|---|---|
-| Appliance input | Add name, power (W), and hours used | Planned |
-| Energy calculator | Estimate kWh and monthly cost | Planned |
-| Energy dashboard | Display appliance totals and charts | Planned |
-| Rule-based advisor | Provide IF–THEN recommendations and reasons | Planned |
-| A* schedule optimizer | Plan flexible appliance times within constraints | Planned |
-| What-if comparison | Compare original vs. suggested usage | Planned |
-
-**MVP = Minimum Viable Product:** the smallest working version that demonstrates the core ideas.
-
-### Outside the first version
-
-- Direct control of real appliances or smart plugs.
-- Real-time electricity meter integration.
-- Guaranteed electricity-bill savings.
-- Automatic learning from real household data.
-- A chatbot or external large language model (for example, Gemini). This may be considered later, but is **not required** for the core AI algorithms.
-
-## 5. AI techniques
-
-### Rule-Based Expert System
-
-Stores simple rules that produce understandable recommendations from appliance facts.
-
-Example (illustrative rule, **not** a universal energy standard):
-
-```text
-IF appliance_type = "air_conditioner"
-AND usage_hours_per_day > 6
-THEN suggest reviewing runtime and temperature settings.
+```powershell
+$Python = (Resolve-Path -LiteralPath (Read-Host 'Python executable in your WattWise environment')).Path
+& $Python -B -m streamlit run app.py --server.address=127.0.0.1 --server.port=8502 --browser.gatherUsageStats=false --theme.base=dark --theme.primaryColor="#818CF8" --theme.backgroundColor="#08090F" --theme.secondaryBackgroundColor="#131827" --theme.textColor="#F2F4FF"
 ```
 
-The system should show which rule triggered and why. Rules will be tested and reviewed before use.
+Open http://127.0.0.1:8502/ and keep PowerShell open. Stop with Ctrl+C. No reinstall is needed for the previously verified environment. If the port is occupied, choose another unused local port and use the matching URL. The app is local-only; no credentials, external AI APIs or database are required.
 
-### A* Search Algorithm
+### Fresh Windows environment
 
-A* explores possible schedules and prioritizes states with the lowest estimated total cost:
+The reviewed Windows reference is CPython 3.12.10 x64, Streamlit 1.67.0, with the pinned packages in `windows-reference/requirements.txt`. The repository does not include Python installers or wheel binaries. If you have the matching approved local wheels, run these commands in the project directory, using a fresh `.venv`:
 
-```text
-f(n) = g(n) + h(n)
+```powershell
+py -3.12 -m venv .venv
+$Python = (Resolve-Path .venv\Scripts\python.exe).Path
+$WheelDir = (Resolve-Path -LiteralPath (Read-Host 'Directory with approved Windows wheels')).Path
+& $Python -m pip --isolated --disable-pip-version-check install --no-index --find-links $WheelDir --only-binary=:all: --require-hashes -r windows-reference/requirements.txt
+if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
+& $Python -m pip check
+if ($LASTEXITCODE -ne 0) { throw 'Dependency check failed' }
+& $Python -B -m streamlit run app.py --server.address=127.0.0.1 --server.port=8502 --browser.gatherUsageStats=false
 ```
 
-- `g(n)`: cost of appliances already scheduled.
-- `h(n)`: lower-bound estimate of the cost to schedule remaining appliances.
-- `f(n)`: estimated total cost through state `n`.
+Without the matching wheel set, a fresh installation needs separately obtained compatible packages; this package does not claim that an online or non-Windows setup has been verified. See [verification runbook](docs/VERIFICATION_RUNBOOK.md) for exact environment and test requirements.
 
-The algorithm must respect appliance constraints, such as available time windows, duration, and limits on simultaneous usage. For a minimum-cost guarantee, the heuristic must not overestimate the remaining cost.
+## Demonstration
 
-**Important:** Moving appliances to another time saves money **only when the relevant electricity price differs by time** (or another modeled pricing constraint makes it cheaper). Under a flat per-kWh rate, changing the time alone does not lower the energy charge.
+1. In Settings, reset the editable sample household.
+2. Review Appliances, allowed times and the 3,000 W flexible-load cap.
+3. In Smart Planner, select Optimize.
+4. Open How this plan was calculated, then Replay A* search to see a separately instrumented, result-checked execution.
+5. In Overview, open Why this recommendation? to inspect the production rules and inference evidence.
 
-For a deeper explanation, read [AI Design](docs/AI_DESIGN.md).
+| Reference example | Original | Optimized |
+|---|---:|---:|
+| Flexible-run charge | THB 25.40 | THB 12.60 |
+| Energy | 4.2 kWh | 4.2 kWh |
 
-## 6. Proposed technology stack
+This is a 50.4% reduction in the **modeled flexible-run charge**, not an entire household bill or a measured energy saving. The example uses simulated prices.
 
-| Technology | Planned role |
+## AI and code
+
+A state is a tuple of start times for scheduled appliances. A successor assigns the next appliance an allowed start that respects the cap. A* ranks candidates by `f = g + h`, where `g` is accumulated charge and `h` is the sum of the cheapest allowed charges for the remaining jobs, relaxing competition for capacity. The heuristic is admissible and consistent. A completed optimal search proves the minimum under the model; an interrupted search is inconclusive.
+
+| File | Purpose |
 |---|---|
-| Python | Calculations and AI algorithms |
-| Streamlit | Web interface and dashboard |
-| Pandas | Organizing and analyzing appliance data (optional) |
-| Plotly | Interactive charts (optional) |
-| Pytest | Automated tests |
-| Git + GitHub | Collaboration and version control |
+| `app.py` | Streamlit interface and user workflow |
+| `src/models.py` | Input validation and problem representation |
+| `src/astar_optimizer.py` | Production A* and uniform-cost search |
+| `src/knowledge.py` | Production rules, forward and backward chaining |
+| `src/calculator.py` | Energy and cost calculations |
+| `src/search_lab.py` | Instrumented replay and internal comparisons |
+| `src/evaluation.py` | Independent exhaustive comparison |
+| `src/studio.py` | Recommendations and optional reasoning views |
+| `src/ui_presentation.py` | Visualization and formatting |
+| `.streamlit/config.toml` | Deep Space theme and loopback settings |
+| `tests/` | Automated regression suites |
 
-No external AI API is needed for the MVP. If a conversational assistant is added in the future, its explanations must use validated results from the calculation/optimization modules.
+Run the core tests from the project directory with the established environment:
 
-## 7. How WattWise is planned to work
-
-```text
-User enters appliances, usage hours, and electricity rate
-                       |
-                       v
-               Input validation
-                       |
-                       v
-            Energy cost calculation
-                       |
-             +---------+----------+
-             |                    |
-             v                    v
-       Rule-based AI         A* scheduling AI
-      (recommendations)     (flexible appliances)
-             |                    |
-             +---------+----------+
-                       |
-                       v
-        Dashboard + savings comparison
+```powershell
+& $Python -B -m unittest discover -s tests -p 'test_core*.py' -v
+& $Python -B -O -m unittest discover -s tests -p 'test_core*.py' -v
 ```
 
-## 8. Electricity calculation example
+For the complete reference test matrix see the [verification runbook](docs/VERIFICATION_RUNBOOK.md).
 
-```text
-Energy (kWh) = Power (W) / 1000 × Usage hours
-Cost = Energy (kWh) × Electricity price (per kWh)
-```
+## Documentation
 
-For example, an appliance rated at **1,200 W**, used for **8 hours/day** for **30 days**:
+- [User and code walkthrough](docs/WALKTHROUGH.md)
+- [Course alignment](docs/COURSE_MAP.md)
+- [Review status and known limitations](docs/REVIEW_STATUS.md)
+- [Verification runbook](docs/VERIFICATION_RUNBOOK.md)
+- [Attribution](docs/ATTRIBUTION.md)
+- [Changelog](CHANGELOG.md)
 
-- Estimated energy: `1.2 × 8 × 30 = 288 kWh`
-- At a *hypothetical flat rate* of **฿4/kWh**: `288 × 4 = ฿1,152`
+## Limits
 
-This is a simplified estimate, not a prediction of a real bill. Actual power consumption, tiered rates, taxes, fixed charges, and other fees may differ.
-
-## 9. Proposed repository structure
-
-```text
-wattwise-ai/
-├── README.md
-├── .gitignore
-├── docs/
-│   ├── PROJECT_GUIDE.md
-│   └── AI_DESIGN.md
-├── src/                  # To be added during implementation
-│   ├── calculator.py
-│   ├── rule_engine.py
-│   └── astar_optimizer.py
-├── tests/                # To be added during implementation
-└── app.py                # To be added during implementation
-```
-
-**Note:** `src/`, `tests/`, and `app.py` are *planned*, not present in the documentation starter pack.
-
-## 10. Development roadmap
-
-- [x] Select project idea and define overall objectives.
-- [x] Prepare the initial proposal and project documentation.
-- [ ] Agree on the MVP requirements and team responsibilities.
-- [ ] Implement and test the energy calculator.
-- [ ] Implement and test the rule-based recommendation engine.
-- [ ] Implement A* scheduling with a small sample dataset.
-- [ ] Build the Streamlit dashboard.
-- [ ] Compare results against a simple baseline schedule.
-- [ ] Prepare a final demo, evaluation, and report.
-
-See [Project Guide](docs/PROJECT_GUIDE.md) for acceptance criteria and a suggested work plan.
-
-## 11. Academic references
-
-Initial conceptual sources from CSC472 course materials:
-
-- *Lec02 — Knowledge Representation* (course-provided lecture file).
-- *Rule-Based Expert Systems* (course-provided lecture file).
-- *Lec04 — Heuristic Search* (course-provided lecture file).
-- *D — Heuristic Search* (course-provided lecture file).
-
-These are background references for the planned AI methods. The WattWise application and results still need to be developed and tested.
-
-## 12. Team and contributions
-
-Team member names and roles will be added after the group confirms them. Please use GitHub Issues to track tasks and pull requests to review code changes.
-
----
-
-**Project note:** WattWise is a student prototype and educational planning tool, not a certified energy audit or a guarantee of savings.
+Up to 32 appliances and four flexible jobs; hourly scheduling, modeled constant power and manual tariff inputs. The load cap applies to the flexible jobs, not the entire household. No real device control or measured savings. Course materials, private review logs and team member details are not distributed. No new license is granted by this package.

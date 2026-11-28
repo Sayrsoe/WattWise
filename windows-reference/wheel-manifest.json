@@ -1,0 +1,575 @@
+[
+  {
+    "dependencies": [
+      "jinja2",
+      "jsonschema>=3.0",
+      "narwhals>=2.4.0",
+      "packaging",
+      "typing-extensions>=4.12.0; python_version < \"3.15\""
+    ],
+    "filename": "altair-6.3.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/altair/",
+    "metadata_sha256": "e2c96038445540d765950ee1286995e6bf2b74eb70133aebf7ab0f2634be0b1e",
+    "project": "altair",
+    "release_metadata": "https://pypi.org/pypi/altair/6.3.0/json",
+    "sha256": "7defb6ca730676dfc99a299768e2769f51585fcb3dc960ea71aacc368929d65e",
+    "size": 797192,
+    "source": "https://files.pythonhosted.org/packages/ca/b9/10a8bb13a0462e0bc4e02c0b7b8237dc24ab590f5bb4be94bec5e8f1d532/altair-6.3.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "6.3.0"
+  },
+  {
+    "dependencies": [
+      "idna>=2.8",
+      "typing_extensions>=4.16.0; python_version < \"3.15\""
+    ],
+    "filename": "anyio-4.16.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/anyio/",
+    "metadata_sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e",
+    "project": "anyio",
+    "release_metadata": "https://pypi.org/pypi/anyio/4.16.0/json",
+    "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+    "size": 134521,
+    "source": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "4.16.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "attrs-26.1.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/attrs/",
+    "metadata_sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
+    "project": "attrs",
+    "release_metadata": "https://pypi.org/pypi/attrs/26.1.0/json",
+    "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "size": 67548,
+    "source": "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "26.1.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "certifi-2026.11.20-py3-none-any.whl",
+    "index": "https://pypi.org/simple/certifi/",
+    "metadata_sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553",
+    "project": "certifi",
+    "release_metadata": "https://pypi.org/pypi/certifi/2026.11.20/json",
+    "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+    "size": 127913,
+    "source": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "2026.11.20"
+  },
+  {
+    "dependencies": [],
+    "filename": "charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/charset-normalizer/",
+    "metadata_sha256": "9e9b0a56383dbb8f94d19b096d1971b6c50b8019c12dcbcd89069f34bcc799d5",
+    "project": "charset-normalizer",
+    "release_metadata": "https://pypi.org/pypi/charset-normalizer/3.5.3/json",
+    "sha256": "40b2ba91f0851aa864994b3c7022e4d96d09026717e6a72e44410d6fb3a74a13",
+    "size": 214472,
+    "source": "https://files.pythonhosted.org/packages/82/78/7913aa5816c1606298274f47caf208efdd4245a0da1e309a13e518cc007b/charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "3.5.3"
+  },
+  {
+    "dependencies": [],
+    "filename": "click-8.5.1-py3-none-any.whl",
+    "index": "https://pypi.org/simple/click/",
+    "metadata_sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc",
+    "project": "click",
+    "release_metadata": "https://pypi.org/pypi/click/8.5.1/json",
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "size": 126163,
+    "source": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "8.5.1"
+  },
+  {
+    "dependencies": [],
+    "filename": "h11-0.16.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/h11/",
+    "metadata_sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64",
+    "project": "h11",
+    "release_metadata": "https://pypi.org/pypi/h11/0.16.0/json",
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+    "size": 37515,
+    "source": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "0.16.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "idna-3.20-py3-none-any.whl",
+    "index": "https://pypi.org/simple/idna/",
+    "metadata_sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+    "project": "idna",
+    "release_metadata": "https://pypi.org/pypi/idna/3.20/json",
+    "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+    "size": 69583,
+    "source": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "3.20"
+  },
+  {
+    "dependencies": [],
+    "filename": "itsdangerous-2.2.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/itsdangerous/",
+    "metadata_sha256": "d2b934fb56708a1b94e439f0255c0f5a8108e3258ec827b18a1dc9c991db9611",
+    "project": "itsdangerous",
+    "release_metadata": "https://pypi.org/pypi/itsdangerous/2.2.0/json",
+    "sha256": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef",
+    "size": 16234,
+    "source": "https://files.pythonhosted.org/packages/04/96/92447566d16df59b2a776c0fb82dbc4d9e07cd95062562af01e408583fc4/itsdangerous-2.2.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "2.2.0"
+  },
+  {
+    "dependencies": [
+      "MarkupSafe>=2.0"
+    ],
+    "filename": "jinja2-3.1.6-py3-none-any.whl",
+    "index": "https://pypi.org/simple/jinja2/",
+    "metadata_sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
+    "project": "jinja2",
+    "release_metadata": "https://pypi.org/pypi/jinja2/3.1.6/json",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "size": 134899,
+    "source": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "3.1.6"
+  },
+  {
+    "dependencies": [
+      "attrs>=22.2.0",
+      "jsonschema-specifications>=2023.03.6",
+      "referencing>=0.28.4",
+      "rpds-py>=0.25.0"
+    ],
+    "filename": "jsonschema-4.26.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/jsonschema/",
+    "metadata_sha256": "05b189866ca98a96da3934bf6b83687ced3ff85325273b77e16b705f6d8b26d2",
+    "project": "jsonschema",
+    "release_metadata": "https://pypi.org/pypi/jsonschema/4.26.0/json",
+    "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "size": 90630,
+    "source": "https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "4.26.0"
+  },
+  {
+    "dependencies": [
+      "referencing>=0.31.0"
+    ],
+    "filename": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+    "index": "https://pypi.org/simple/jsonschema-specifications/",
+    "metadata_sha256": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d",
+    "project": "jsonschema-specifications",
+    "release_metadata": "https://pypi.org/pypi/jsonschema-specifications/2025.9.1/json",
+    "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "size": 18437,
+    "source": "https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "2025.9.1"
+  },
+  {
+    "dependencies": [],
+    "filename": "markupsafe-3.0.4-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/markupsafe/",
+    "metadata_sha256": "08fa79954ab288d778b0fee4f0e6c7dbc869e545a415747d1324622465d3b08d",
+    "project": "markupsafe",
+    "release_metadata": "https://pypi.org/pypi/markupsafe/3.0.4/json",
+    "sha256": "11935df9bf455ed0c04eb87bcd720f02b1fe5e02128a9430f23aed6f93336fc7",
+    "size": 14303,
+    "source": "https://files.pythonhosted.org/packages/3f/bf/62495e180b7000aaf30000fff849e933f74264638057176cf46852500adc/markupsafe-3.0.4-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "3.0.4"
+  },
+  {
+    "dependencies": [],
+    "filename": "narwhals-2.29.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/narwhals/",
+    "metadata_sha256": "10f6c4c5a017640f6c8406f5833adea64a4929f93fd737e877ca6c08f5f851c2",
+    "project": "narwhals",
+    "release_metadata": "https://pypi.org/pypi/narwhals/2.29.0/json",
+    "sha256": "1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc",
+    "size": 501718,
+    "source": "https://files.pythonhosted.org/packages/9e/2b/20b4b463c3795dc390db8fa6ec2b5c3e0aea90a760f813305da4c33dd814/narwhals-2.29.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "2.29.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/numpy/",
+    "metadata_sha256": "b184c8d5951f32a8b8b080ff80744e0b80523783061402446a5dcaf52dc40bff",
+    "project": "numpy",
+    "release_metadata": "https://pypi.org/pypi/numpy/2.5.5/json",
+    "sha256": "919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30",
+    "size": 12580189,
+    "source": "https://files.pythonhosted.org/packages/d1/71/b1ce51834c21020d189332979d38ba7350eb6cd7ca8c8ec424a663b0ca6f/numpy-2.5.5-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "2.5.5"
+  },
+  {
+    "dependencies": [],
+    "filename": "packaging-26.4-py3-none-any.whl",
+    "index": "https://pypi.org/simple/packaging/",
+    "metadata_sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62",
+    "project": "packaging",
+    "release_metadata": "https://pypi.org/pypi/packaging/26.4/json",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "size": 140049,
+    "source": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "26.4"
+  },
+  {
+    "dependencies": [
+      "numpy>=2.0.2; python_version < \"3.14\"",
+      "python-dateutil>=2.9.0",
+      "tzdata; sys_platform == \"win32\""
+    ],
+    "filename": "pandas-3.1.1-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/pandas/",
+    "metadata_sha256": "cad8d83d2ccb92a42ae58c0164170ec0e21517bec2ffaad4d84f5fea4a2ad096",
+    "project": "pandas",
+    "release_metadata": "https://pypi.org/pypi/pandas/3.1.1/json",
+    "sha256": "eef35cb3f07dbc8e10e298b8a55ee4aa04d6511f27d5277f13c3df45d3bbef5c",
+    "size": 10751076,
+    "source": "https://files.pythonhosted.org/packages/c8/35/54c22df9e6bdb0fa001da2b8855f997addafd9575f14f25c166a8ef96b6e/pandas-3.1.1-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "3.1.1"
+  },
+  {
+    "dependencies": [],
+    "filename": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/pillow/",
+    "metadata_sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5",
+    "project": "pillow",
+    "release_metadata": "https://pypi.org/pypi/pillow/13.0.0/json",
+    "sha256": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
+    "size": 7272166,
+    "source": "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "13.0.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "protobuf-7.36.2-cp310-abi3-win_amd64.whl",
+    "index": "https://pypi.org/simple/protobuf/",
+    "metadata_sha256": "445916389cc3a87d5f815d763192372a17a221339d474cb661523157bf07d61c",
+    "project": "protobuf",
+    "release_metadata": "https://pypi.org/pypi/protobuf/7.36.2/json",
+    "sha256": "a300819d441e078a5608c0d3c709796bb548136058fda017ae51d425b44fd353",
+    "size": 456514,
+    "source": "https://files.pythonhosted.org/packages/8a/55/b77bda4e5e5f5971fb51b07663694690e9afdb9402136c16a522bd621cad/protobuf-7.36.2-cp310-abi3-win_amd64.whl",
+    "tags": [
+      "cp310-abi3-win_amd64"
+    ],
+    "version": "7.36.2"
+  },
+  {
+    "dependencies": [],
+    "filename": "pyarrow-26.0.1-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/pyarrow/",
+    "metadata_sha256": "266e9de74290f2dae9851af87d34a1fbb727e238615af836aebd82a1b0bb2d1a",
+    "project": "pyarrow",
+    "release_metadata": "https://pypi.org/pypi/pyarrow/26.0.1/json",
+    "sha256": "9379f0d1056cad6866c4697aec83a15830202ec7e0bd52f8bd508b316260fa61",
+    "size": 29078866,
+    "source": "https://files.pythonhosted.org/packages/30/61/d94decccacb4dd40a4ebeed0ff3b2cea8f0b680f50184ea7eb0264db779b/pyarrow-26.0.1-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "26.0.1"
+  },
+  {
+    "dependencies": [
+      "jinja2>=2.10.1",
+      "numpy>=1.16.4"
+    ],
+    "filename": "pydeck-0.9.3-py2.py3-none-any.whl",
+    "index": "https://pypi.org/simple/pydeck/",
+    "metadata_sha256": "c906606245b896f48f560a2175dc6ade991447f8e545dec8539678e1134eb71d",
+    "project": "pydeck",
+    "release_metadata": "https://pypi.org/pypi/pydeck/0.9.3/json",
+    "sha256": "d8a47c11c81fb12d51b1feb42427ff4f0e13cb599e48931021b2cba98b6849a6",
+    "size": 11428091,
+    "source": "https://files.pythonhosted.org/packages/6f/34/3998411437aff304a9ed4fa37a6fe1ef3132bcd2b5eac59851b80c86123c/pydeck-0.9.3-py2.py3-none-any.whl",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "version": "0.9.3"
+  },
+  {
+    "dependencies": [
+      "tzdata"
+    ],
+    "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/python-dateutil/",
+    "metadata_sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+    "project": "python-dateutil",
+    "release_metadata": "https://pypi.org/pypi/python-dateutil/4.0.0/json",
+    "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "size": 92853,
+    "source": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "4.0.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "python_multipart-0.0.34-py3-none-any.whl",
+    "index": "https://pypi.org/simple/python-multipart/",
+    "metadata_sha256": "7ae5098b90f36f21872617324c84a25d7d8b44426810d0e3edcd16bea35bff31",
+    "project": "python-multipart",
+    "release_metadata": "https://pypi.org/pypi/python-multipart/0.0.34/json",
+    "sha256": "ebacd224bd686eee2f9aa1066a657affe07435a185834e05e5235e2e59173e91",
+    "size": 32585,
+    "source": "https://files.pythonhosted.org/packages/f5/0e/090c52b122d8ec5fa37942c1410fea9cf04ce98bca0c84dde7f0aa11594d/python_multipart-0.0.34-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "0.0.34"
+  },
+  {
+    "dependencies": [
+      "attrs>=22.2.0",
+      "rpds-py>=0.7.0",
+      "typing-extensions>=4.4.0; python_version < \"3.13\""
+    ],
+    "filename": "referencing-0.37.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/referencing/",
+    "metadata_sha256": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a",
+    "project": "referencing",
+    "release_metadata": "https://pypi.org/pypi/referencing/0.37.0/json",
+    "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "size": 26766,
+    "source": "https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "0.37.0"
+  },
+  {
+    "dependencies": [
+      "charset_normalizer<4,>=2",
+      "idna<4,>=2.5",
+      "urllib3<3,>=1.26",
+      "certifi>=2023.5.7"
+    ],
+    "filename": "requests-2.34.2-py3-none-any.whl",
+    "index": "https://pypi.org/simple/requests/",
+    "metadata_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+    "project": "requests",
+    "release_metadata": "https://pypi.org/pypi/requests/2.34.2/json",
+    "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "size": 73075,
+    "source": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "2.34.2"
+  },
+  {
+    "dependencies": [],
+    "filename": "rpds_py-2026.9.1-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/rpds-py/",
+    "metadata_sha256": "778fb36890d26c5657d256db3e61a05a637468aa4cf607f8d1059c5079fcefd8",
+    "project": "rpds-py",
+    "release_metadata": "https://pypi.org/pypi/rpds-py/2026.9.1/json",
+    "sha256": "5ce8943f79c2210f7abcc28e86367b03b28d95027fd01c46d2472373ae70c86f",
+    "size": 222923,
+    "source": "https://files.pythonhosted.org/packages/1c/84/1700cc748d0eaa747486e4e82882d2575224e6e9a3148df583058850c629/rpds_py-2026.9.1-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "2026.9.1"
+  },
+  {
+    "dependencies": [
+      "anyio<5,>=4.0.0",
+      "typing-extensions>=4.10.0; python_version < \"3.13\""
+    ],
+    "filename": "starlette-1.10.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/starlette/",
+    "metadata_sha256": "82f72dde2c5c3c55d45d9461adce5e30973481f7f3e10b59e497bbc5b8abf598",
+    "project": "starlette",
+    "release_metadata": "https://pypi.org/pypi/starlette/1.10.0/json",
+    "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+    "size": 80571,
+    "source": "https://files.pythonhosted.org/packages/88/2e/947cfe02def9371c07cd5bf5b6b61c829e9aecb9904db02a66cfafbc1eec/starlette-1.10.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "1.10.0"
+  },
+  {
+    "dependencies": [
+      "altair!=5.4.0,!=5.4.1,<7,>=5.0.0",
+      "click<9,>=7.0",
+      "numpy<3,>=1.25.0",
+      "packaging>=20",
+      "pandas<4,>=1.5.3",
+      "pillow<14,>=9.2.0",
+      "pydeck<1,>=0.8.0b4",
+      "protobuf<8,>=5.26.1",
+      "pyarrow!=25.0.0,<27,>=12.0.0",
+      "requests<3,>=2.27",
+      "typing-extensions<5,>=4.10.0",
+      "starlette<2,>=0.46.0",
+      "uvicorn<1,>=0.30.0",
+      "anyio<5,>=4.0.0",
+      "python-multipart<1,>=0.0.10",
+      "websockets<18,>=12.0.0",
+      "itsdangerous<3,>=2.1.2",
+      "watchdog<8,>=2.1.5; platform_system != \"Darwin\""
+    ],
+    "filename": "streamlit-1.67.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/streamlit/",
+    "metadata_sha256": "d43490cfb28434dcbf34c1ea09ad5e120165a97f7deabf0b60590c8fee8df4fb",
+    "project": "streamlit",
+    "release_metadata": "https://pypi.org/pypi/streamlit/1.67.0/json",
+    "sha256": "f29da87c443bfbdfc52738616e3d65745d438e718da8faf69e2be0da1e52ce64",
+    "size": 11235773,
+    "source": "https://files.pythonhosted.org/packages/58/c4/59f60e52e8f679488bf0caecbe3a8469af1d3d72c352bb0f306915a3e667/streamlit-1.67.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "1.67.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/typing-extensions/",
+    "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+    "project": "typing-extensions",
+    "release_metadata": "https://pypi.org/pypi/typing-extensions/4.16.0/json",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "size": 45571,
+    "source": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "4.16.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+    "index": "https://pypi.org/simple/tzdata/",
+    "metadata_sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8",
+    "project": "tzdata",
+    "release_metadata": "https://pypi.org/pypi/tzdata/2026.6/json",
+    "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "size": 348210,
+    "source": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "version": "2026.6"
+  },
+  {
+    "dependencies": [],
+    "filename": "urllib3-2.8.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/urllib3/",
+    "metadata_sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4",
+    "project": "urllib3",
+    "release_metadata": "https://pypi.org/pypi/urllib3/2.8.0/json",
+    "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+    "size": 135717,
+    "source": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "2.8.0"
+  },
+  {
+    "dependencies": [
+      "click>=7.0",
+      "h11>=0.8"
+    ],
+    "filename": "uvicorn-0.54.0-py3-none-any.whl",
+    "index": "https://pypi.org/simple/uvicorn/",
+    "metadata_sha256": "9399e5ddda3d26e842d6fb5420c38b0857aac568d53badbdc224b3a21339efa8",
+    "project": "uvicorn",
+    "release_metadata": "https://pypi.org/pypi/uvicorn/0.54.0/json",
+    "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+    "size": 87427,
+    "source": "https://files.pythonhosted.org/packages/38/0c/b54a4fdd7f90a3af8b02ebc9ce6712c2c208b7926a2f7bad95c33ebbe943/uvicorn-0.54.0-py3-none-any.whl",
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "0.54.0"
+  },
+  {
+    "dependencies": [],
+    "filename": "watchdog-7.1.1-py3-none-win_amd64.whl",
+    "index": "https://pypi.org/simple/watchdog/",
+    "metadata_sha256": "f96d72e98e45da68e77ae7e865466ce36ab81cc623007eeb58b394ec9ca1887c",
+    "project": "watchdog",
+    "release_metadata": "https://pypi.org/pypi/watchdog/7.1.1/json",
+    "sha256": "f6e0da274cc1610b37ff7afe0c2a2b454308a0684efea0bfb7bedaa530b08106",
+    "size": 116063,
+    "source": "https://files.pythonhosted.org/packages/31/57/ff9edd8e7c1b9a0749c5db4dd154667140a3b8414659960fe182d18d6b4e/watchdog-7.1.1-py3-none-win_amd64.whl",
+    "tags": [
+      "py3-none-win_amd64"
+    ],
+    "version": "7.1.1"
+  },
+  {
+    "dependencies": [],
+    "filename": "websockets-17.4-cp312-cp312-win_amd64.whl",
+    "index": "https://pypi.org/simple/websockets/",
+    "metadata_sha256": "0f4dbbb04b659eb336bddd7ca16901e19f9252011c1f9fe03d3002b39cf8d653",
+    "project": "websockets",
+    "release_metadata": "https://pypi.org/pypi/websockets/17.4/json",
+    "sha256": "dde9cd67f18803949ebf96de8aba12b8ec5ee3115e34c75a2db85a3b0a6c20d5",
+    "size": 219561,
+    "source": "https://files.pythonhosted.org/packages/59/31/d1636ba67ee9232a60033d90483e48686aa3856014e59110f29015f97bd2/websockets-17.4-cp312-cp312-win_amd64.whl",
+    "tags": [
+      "cp312-cp312-win_amd64"
+    ],
+    "version": "17.4"
+  }
+]
