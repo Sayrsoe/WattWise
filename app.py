@@ -1,5 +1,6 @@
 """WattWise energy management workspaces."""
 from dataclasses import replace
+from pathlib import Path
 
 import streamlit as st
 
@@ -8,9 +9,10 @@ from src.calculator import calculate, compare, decimal_text
 from src.models import SessionIds, evaluate_baseline, fixed, flexible, number, scenario
 from src.studio import example, plan_evidence, plan_replay, recommendations, table
 from src.scenarios import invented, preview, restrict_hours, timeline
-from src.ui_presentation import deep_space_timeline
+from src.ui_presentation import themed_timeline
 
 st.set_page_config(page_title="WattWise · Energy management", layout="wide")
+st.html(Path(__file__).resolve().with_name(".streamlit") / "wattwise.css")
 s = st.session_state
 
 
@@ -101,6 +103,18 @@ def inventory(overview=False):
         table(rows)
     else:
         st.info("Add an appliance to estimate household energy.")
+
+
+def overview():
+    with st.container(key="overview"):
+        with st.container(key="overview-metrics"):
+            household()
+        with st.container(key="overview-details"):
+            usage, advice = st.columns([3, 2], gap="medium")
+            with usage, st.container(border=True, key="overview-usage"):
+                inventory(overview=True)
+            with advice, st.container(border=True, key="overview-recommendations"):
+                recommendations(f, entries)
 
 
 def management():
@@ -235,12 +249,15 @@ def planner():
             original.metric("Original flexible charge",
                             money(comparison.baseline.micro_thb)+" THB" if comparison else "Unavailable",
                             border=True)
-            optimized.metric("Optimized flexible charge", money(plan.micro_thb)+" THB", border=True)
+            with optimized, st.container(key="planner-optimized"):
+                st.metric("Optimized flexible charge", money(plan.micro_thb)+" THB", border=True)
             before = {}
             if comparison:
                 before = dict(comparison.baseline.assignments)
-                st.write(f"Original {money(comparison.baseline.micro_thb)} THB · Reduction {money(comparison.difference_micro_thb)} THB · "
-                         + (comparison.percentage_text+"%" if comparison.percentage_text else "N/A"))
+                savings_key = "planner-savings" if comparison.difference_micro_thb > 0 else None
+                with st.container(key=savings_key):
+                    st.write(f"Original {money(comparison.baseline.micro_thb)} THB · Reduction {money(comparison.difference_micro_thb)} THB · "
+                             + (comparison.percentage_text+"%" if comparison.percentage_text else "N/A"))
                 st.write(f"Flexible energy before / after: {units(comparison.baseline.watt_hours)} / {units(plan.watt_hours)} kWh")
                 if comparison.difference_micro_thb:
                     st.caption("Start times lower the modeled charge. Both plans use the same amount of energy.")
@@ -258,7 +275,7 @@ def planner():
                            "Optimized load (W)":v} for i,v in enumerate(plan.loads)],hide_index=True)
             st.subheader("24-hour timeline")
             st.caption("Flexible jobs and hourly load in watts. The hourly table provides the same load values.")
-            st.image(deep_space_timeline(timeline(f,plan,comparison.baseline if comparison else None)), width="stretch")
+            st.image(themed_timeline(timeline(f,plan,comparison.baseline if comparison else None)), width="stretch")
         else:
             message = {
                 "EMPTY": "No flexible appliances to schedule.",
@@ -292,10 +309,7 @@ if s.editor:
     editor()
     household()
 elif page == "Overview":
-    household()
-    inventory(overview=True)
-    st.caption("Manage your inventory in Appliances. Use Smart Planner to schedule flexible runs.")
-    recommendations(f, entries)
+    overview()
 elif page == "Appliances":
     inventory()
     with st.container(border=True):

@@ -13,7 +13,7 @@ TRACE_COLORS = {
     "rejected": "#883F52",
     "ancestor": "#30374C",
 }
-PATH_COLOR = "#3D4E9B"
+PATH_COLOR = "#B7FF78"
 PRIORITY = {
     "A*": "g + h",
     "UCS": "g",
@@ -77,21 +77,25 @@ def tree_svg(events, path):
             shapes.append(f'<line x1="{px + 63}" y1="{py}" x2="{x - 63}" y2="{y}" stroke="#7383AB" stroke-width="2"/>')
     for p, (x, y) in positions.items():
         kind = latest[p].kind if p in latest else "ancestor"
-        outline = "#B7C4FF" if p in path else "#D2D9F3" if p == events[-1].prefix else "#687592"
+        outline = PATH_COLOR if p in path else "#FFFFFF" if p == events[-1].prefix else "#687592"
         fill = PATH_COLOR if p in path else TRACE_COLORS[kind]
+        text_color = "#080808" if p in path else "#FFFFFF"
         label = "returned path" if p in path else kind
         shapes.append(f'<rect x="{x-63}" y="{y-22}" width="126" height="44" rx="8" fill="{fill}" stroke="{outline}"/>')
         for line, dy, font_size in ((node_id(p), -2, 16), (label, 14, 12)):
-            shapes.append(f'<text x="{x}" y="{y+dy}" text-anchor="middle" fill="#ffffff" '
+            shapes.append(f'<text x="{x}" y="{y+dy}" text-anchor="middle" fill="{text_color}" '
                           f'font-size="{font_size}" font-family="sans-serif">{escape(line)}</text>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
             f'width="{width}" height="{height}">' + "".join(shapes) + "</svg>")
 
 
 
-def deep_space_timeline(svg):
+def themed_timeline(svg):
     """Recolor the existing escaped timeline without changing any data or geometry."""
-    for old, new in (("#102d31", "#131827"), ("#eff8f7", "#F2F4FF"),
-                     ("#96abd3", "#A5B4FC"), ("#55d5ba", "#C4B5FD")):
+    for old, new in (("#102d31", "#1A1A1A"), ("#eff8f7", "#FFFFFF"),
+                     ("#96abd3", "#A3A3A3"), ("#55d5ba", "#B7FF78"),
+                     ("#f2c074", "#FFFFFF")):
         svg = svg.replace(f'fill="{old}"', f'fill="{new}"')
-    return svg.replace(">Teal: optimized</text>", ">Violet: optimized</text>")
+    return (svg.replace(">Blue: original</text>", ">Original (gray)</text>")
+               .replace(">Teal: optimized</text>", ">Optimized (light green)</text>")
+               .replace(">Amber: flexible power cap</text>", ">Flexible cap (white)</text>"))

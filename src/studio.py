@@ -205,7 +205,7 @@ def plan_replay(facts, production):
              f"Parent **{node_id(e.parent) if e.parent is not None else '—'}** · Action {action}")
     st.subheader("Recorded search tree")
     st.image(tree_svg(run.events[:s.frame+1], run.path if s.frame==n-1 else ()), width="stretch")
-    st.caption("Generated (blue) · Popped (violet) · Expanded (slate) · Capacity rejected (red) · Returned path (indigo). "
+    st.caption("Generated (blue) · Popped (violet) · Expanded (slate) · Capacity rejected (red) · Returned path (light green). "
                "Each node label is its unique start-hour prefix. Event numbers count actions on those nodes.")
     st.caption("Window shows the latest 10 touched nodes and their ancestors. The final playback frame also shows the returned path when available.")
     trace_scores(facts, e)

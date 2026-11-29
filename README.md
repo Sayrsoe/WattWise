@@ -17,7 +17,7 @@ Open PowerShell in the repository folder (the directory containing `app.py`). Su
 
 ```powershell
 $Python = (Resolve-Path -LiteralPath (Read-Host 'Python executable in your WattWise environment')).Path
-& $Python -B -m streamlit run app.py --server.address=127.0.0.1 --server.port=8502 --browser.gatherUsageStats=false --theme.base=dark --theme.primaryColor="#818CF8" --theme.backgroundColor="#08090F" --theme.secondaryBackgroundColor="#131827" --theme.textColor="#F2F4FF"
+& $Python -B -m streamlit run app.py --server.address=127.0.0.1 --server.port=8502 --browser.gatherUsageStats=false
 ```
 
 Open http://127.0.0.1:8502/ and keep PowerShell open. Stop with Ctrl+C. No reinstall is needed for the previously verified environment. If the port is occupied, choose another unused local port and use the matching URL. The app is local-only; no credentials, external AI APIs or database are required.
@@ -69,7 +69,7 @@ A state is a tuple of start times for scheduled appliances. A successor assigns 
 | `src/evaluation.py` | Independent exhaustive comparison |
 | `src/studio.py` | Recommendations and optional reasoning views |
 | `src/ui_presentation.py` | Visualization and formatting |
-| `.streamlit/config.toml` | Deep Space theme and loopback settings |
+| `.streamlit/config.toml` | Shared interface theme and loopback settings |
 | `tests/` | Automated regression suites |
 
 Run the core tests from the project directory with the established environment:

@@ -6,16 +6,17 @@ headless = true
 gatherUsageStats = false
 [theme]
 base = "dark"
-primaryColor = "#A5B4FC"
-backgroundColor = "#08090F"
-secondaryBackgroundColor = "#131827"
-textColor = "#F2F4FF"
-borderColor = "#46516B"
-dataframeHeaderBackgroundColor = "#1C2336"
+primaryColor = "#B7FF78"
+backgroundColor = "#080808"
+secondaryBackgroundColor = "#1A1A1A"
+textColor = "#FFFFFF"
+linkColor = "#B7FF78"
+borderColor = "#666666"
+dataframeHeaderBackgroundColor = "#1A1A1A"
 showWidgetBorder = true
 showSidebarBorder = true
 [theme.sidebar]
-backgroundColor = "#0B0E18"
-secondaryBackgroundColor = "#192136"
+backgroundColor = "#1A1A1A"
+secondaryBackgroundColor = "#242424"
 [client]
 toolbarMode = "minimal"
